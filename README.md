@@ -2,10 +2,11 @@
 
 [![Python Version](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Active%20Learning-success?style=for-the-badge)]()
-[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=for-the-badge)](#contributing)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=for-the-badge)](#-contributing)
 
-A curated collection of Python practice problems, beginner-friendly exercises, algorithm challenges, and interview preparation questions implemented in interactive Jupyter Notebooks (`.ipynb`).
+A structured collection of **60 Python practice questions**, categorized across two interactive Jupyter Notebooks (`.ipynb`) covering beginner fundamentals, algorithms, string manipulation patterns, functions, and object-oriented programming (OOP).
 
 ---
 
@@ -13,12 +14,12 @@ A curated collection of Python practice problems, beginner-friendly exercises, a
 
 - [Overview](#-overview)
 - [Repository Structure](#-repository-structure)
-- [Notebook Breakdown & Topics Covered](#-notebook-breakdown--topics-covered)
-  - [1. Beginner Practice Questions (`questions.ipynb`)](#1-beginner-practice-questions-questionsipynb)
-  - [2. Intermediate & Interview Questions (`python.ipynb`)](#2-intermediate--interview-questions-pythonipynb)
-- [Key Concepts & Summary](#-key-concepts--summary)
+- [Notebooks Breakdown](#-notebooks-breakdown)
+  - [1. Beginner Practice Questions (`questions.ipynb` - 40 Questions)](#1-beginner-practice-questions-questionsipynb---40-questions)
+  - [2. Intermediate & Interview Questions (`python.ipynb` - 20 Questions)](#2-intermediate--interview-questions-pythonipynb---20-questions)
+- [Key Concepts Covered](#-key-concepts-covered)
 - [Getting Started & Usage](#-getting-started--usage)
-- [Prerequisites](#-prerequisites)
+- [Recommended Learning Roadmap](#-recommended-learning-roadmap)
 - [Contributing](#-contributing)
 - [License](#-license)
 
@@ -26,15 +27,9 @@ A curated collection of Python practice problems, beginner-friendly exercises, a
 
 ## 📖 Overview
 
-This repository is designed to help beginners build strong foundations in Python programming and progress toward solving popular coding interview questions. The repository contains hands-on solutions categorized by difficulty and concept:
-
-- **Fundamentals**: Arithmetic, variables, type conversions, and number systems.
-- **Control Flow**: Conditionals (`if`, `elif`, `else`, nested conditions) and decision logic.
-- **Loops & Iteration**: Sequence traversal, ranges, and patterns.
-- **Strings & Slicing**: Advanced string transformations, reversal techniques, and compression.
-- **Data Structures**: Dictionaries, frequency maps, lists, and character sorting.
-- **Functions & Math**: Custom functions, parameter handling, GCD, and factorials.
-- **OOP (Object-Oriented Programming)**: Structuring code with classes and methods.
+This repository is organized as a step-by-step learning resource for Python programmers:
+- **`questions.ipynb` (Q1 – Q40)**: Core beginner exercises including input/output, arithmetic operations, number system conversions, basic & nested conditionals, real-world decision logic, and loops.
+- **`python.ipynb` (Q1 – Q20)**: Intermediate and interview-oriented coding problems focusing on mathematical algorithms, complex string transformations, dictionary frequency mapping, custom functions, and OOP basics.
 
 ---
 
@@ -42,124 +37,115 @@ This repository is designed to help beginners build strong foundations in Python
 
 ```text
 .
-├── questions.ipynb   # 40 Beginner-to-Intermediate practice questions with step-by-step logic
-├── python.ipynb      # Intermediate & Important Interview coding problems (Strings, Functions, OOP)
-└── README.md         # Comprehensive documentation of the repository
+├── .gitignore          # Ignores cache (__pycache__), virtual environments, and checkpoints
+├── LICENSE             # MIT License
+├── README.md           # Repository documentation and problem index
+├── python.ipynb        # 20 Intermediate & Interview coding questions (Strings, Functions, OOP)
+├── questions.ipynb     # 40 Beginner practice questions (I/O, Math, Conditionals, Loops)
+└── requirements.txt    # Project dependencies for running Jupyter Notebooks
 ```
 
 ---
 
-## 📚 Notebook Breakdown & Topics Covered
+## 📚 Notebooks Breakdown
 
-### 1. Beginner Practice Questions (`questions.ipynb`)
-
-Contains **40 structured practice questions** covering foundational Python concepts:
+### 1. Beginner Practice Questions (`questions.ipynb` - 40 Questions)
 
 | # | Category | Problem Statement / Topic |
 |---|---|---|
-| **Q1** | Basic I/O | Print formatted output statements |
+| **Q1** | Basic I/O | Print formatted output statements in Python |
 | **Q2** | Arithmetic | Add two user-input numbers |
 | **Q3** | Arithmetic | Calculate square of a number ($x^2$) |
 | **Q4** | Math Operations | Compute square root of a number ($\sqrt{x}$) |
 | **Q5** | Arithmetic | Calculate cube of a number ($x^3$) |
 | **Q6** | Geometry | Compute area of a triangle ($\frac{1}{2} \times \text{base} \times \text{height}$) |
 | **Q7** | Financial Math | Calculate Simple Interest ($\text{SI} = \frac{P \times R \times T}{100}$) |
-| **Q8** | Unit Conversion | Convert Celsius temperature to Fahrenheit |
-| **Q9** | Variables | Swap values of two variables without a temporary variable |
-| **Q10** | Variables | Swap values of two variables using a temporary variable |
+| **Q8** | Unit Conversion | Convert Celsius temperature into Fahrenheit |
+| **Q9** | Variables | Swap values of two variables without a third variable |
+| **Q10** | Variables | Swap values of two variables using a third temporary variable |
 | **Q11** | Number Systems | Convert decimal integer to binary using `bin()` |
 | **Q12** | Number Systems | Convert decimal integer to octal using `oct()` |
 | **Q13** | Number Systems | Convert decimal integer to hexadecimal using `hex()` |
 | **Q14** | Conditionals | Check if number is even; if even, calculate its square |
 | **Q15** | Conditionals | Check if number is odd; if odd, calculate its cube |
-| **Q16** | Character Logic | Check if character is an alphabet letter |
-| **Q17** | Character Logic | Check if character is uppercase and print it |
-| **Q18** | Logical Operators | Check divisibility by both 3 and 7 |
-| **Q19** | Conditionals | Determine if a number is Even or Odd |
+| **Q16** | Character Logic | Check whether a given character is an alphabet letter |
+| **Q17** | Character Logic | Check whether a character is uppercase and print it |
+| **Q18** | Logical Operators | Check whether a number is divisible by both 3 and 7 |
+| **Q19** | Conditionals | Check whether a number is Even or Odd |
 | **Q20** | Conditionals | Square number if even, cube number if odd |
-| **Q21** | String/Char | Check if a character is a vowel (case-insensitive) |
-| **Q22** | String/Char | Check if a character is a consonant |
-| **Q23** | Comparison | Find the largest of two numbers |
-| **Q24** | Comparison | Find the smallest of two numbers |
-| **Q25** | Number Logic | Check if a number is a 3-digit number (100–999 / -999–-100) |
+| **Q21** | String/Char | Check whether a character is a vowel (case-insensitive) |
+| **Q22** | String/Char | Check whether a character is a consonant |
+| **Q23** | Comparison | Find the largest among two numbers |
+| **Q24** | Comparison | Find the smallest among two numbers |
+| **Q25** | Number Logic | Check whether a given number is a 3-digit number (100–999) |
 | **Q26** | Conditionals | Classify number as Positive, Negative, or Zero |
 | **Q27** | Comparison | Find the largest among three numbers |
 | **Q28** | Comparison | Find the smallest among three numbers |
-| **Q29** | Date/Calendar Logic | Determine if a given year is a Leap Year |
-| **Q30** | Practical App | Build a four-function arithmetic calculator (`+`, `-`, `*`, `/`) |
-| **Q31** | Decision Logic | Calculate student grade based on percentage brackets |
-| **Q32** | Decision Logic | Categorize person by age group (Child, Teen, Adult, Senior) |
-| **Q33** | Lookup Logic | Convert day number (1–7) to day of the week |
-| **Q34** | Tax Calculation | Compute income tax brackets based on salary tiers |
-| **Q35** | Validation | Classify character as vowel, consonant, or non-alphabet |
-| **Q36** | Nested Conditions | Evaluate loan eligibility based on age and income threshold |
-| **Q37** | Nested Conditions | Determine employee bonus eligibility based on experience & salary |
-| **Q38** | Nested Conditions | Multi-tier student pass/fail and grade determination |
-| **Q39** | Loops (`for`) | Print a string $N$ times using `range()` |
+| **Q29** | Calendar Logic | Check whether a given year is a Leap Year |
+| **Q30** | Practical App | Build a four-operation calculator (`+`, `-`, `*`, `/`) |
+| **Q31** | Decision Logic | Determine student grade based on percentage brackets |
+| **Q32** | Decision Logic | Categorize person by age group (Child, Teenage, Adult, Senior) |
+| **Q33** | Lookup Logic | Display corresponding day of the week from day number (1–7) |
+| **Q34** | Tax Calculation | Calculate income tax percentages based on salary slabs |
+| **Q35** | Validation | Classify a character as vowel, consonant, or non-alphabet |
+| **Q36** | Nested Conditions | Evaluate bank loan eligibility based on age and income |
+| **Q37** | Nested Conditions | Calculate employee bonus based on experience and salary |
+| **Q38** | Nested Conditions | Multi-tier student pass/fail and grade evaluation |
+| **Q39** | Loops (`for`) | Print a given name 5 times using `range()` |
 | **Q40** | Loops (`for`) | Display numbers sequentially from 1 to 7 |
 
 ---
 
-### 2. Intermediate & Interview Questions (`python.ipynb`)
+### 2. Intermediate & Interview Questions (`python.ipynb` - 20 Questions)
 
-Focuses on **interview-oriented coding challenges**, algorithm logic, string manipulations, and reusable modular functions:
-
-#### 🔹 Mathematics & Algorithms
-- **Greatest Common Divisor (GCD / HCF)**: Determine highest common factor of two numbers using iterative logic.
-- **Factorial Calculation**: Compute $n!$ using custom functions.
-
-#### 🔹 String Transformations & Slicing Patterns
-- **Sentence Word Reversal**: Reverse the sequence of words in a sentence.
-  - *Example*: `"we are learning Python"` ➔ `"Python learning are we"`
-- **Selective Word Reversal**: Reverse only odd-indexed words in a sentence.
-  - *Example*: `"we love to code in Python"` ➔ `"we evol to edoc in nohtyP"`
-- **Full String Inversion**: Reverse entire string character by character.
-- **Run-Length String Expansion**:
-  - *Format 1*: Convert encoded pattern `a4b3c3` ➔ `aaaabbbccc`
-  - *Format 2*: Convert mixed pattern `b3c3a4` ➔ sorted expanded string `aaaabbbccc`
-- **Character Shift via ASCII Codecs**: Shift character forward by $N$ using `ord()` and `chr()` (e.g. `a4b6c4` ➔ `aebhcg`).
-- **Index-based Slicing & Extraction**:
-  - Remove characters at even indices with edge-case handling for single/empty strings.
-  - Extract first 3 and last 3 characters of a string ($len \ge 6$).
-  - Separate even-index and odd-index characters.
-
-#### 🔹 Dictionary & Frequency Maps
-- **Character Frequency Counter**: Count occurrences of each character using `dict.get()`.
-- **Occurrence Formatter**: Display character frequency count in readable sentences.
-- **String Compression**: Convert repeated characters to run-length count format (e.g. `ababca` ➔ `3a2b1c`).
-- **Alphanumeric Character Segregation**: Group alphabets and numbers separately and sort each group (e.g., `D5A2B1` ➔ `ABD125`).
-- **Vowel Frequency Counter**: Count total vowels present in an arbitrary string.
-
-#### 🔹 Functions & Object-Oriented Programming (OOP)
-- Functions without arguments & interactive user inputs.
-- Parameterized functions with return values.
-- Introduction to OOP principles and class structures in Python.
+| # | Section | Problem Statement & Description | Sample Input ➔ Output |
+|---|---|---|---|
+| **Q1** | Math & Algorithms | Find Greatest Common Divisor (GCD / HCF) of two numbers | `12, 16` ➔ `4` |
+| **Q2** | Strings | Reverse the order of words in a sentence | `"learning Python easy"` ➔ `"easy Python learning"` |
+| **Q3** | Strings | Reverse words in a sentence using a one-liner approach | `"code to love we"` ➔ `"we love to code"` |
+| **Q4** | Strings | Reverse every second (odd-indexed) word in a sentence | `"we love to code"` ➔ `"we evol to edoc"` |
+| **Q5** | Strings | Reverse an entire string character-by-character | `"Python"` ➔ `"nohtyP"` |
+| **Q6** | String Expansion | Expand encoded string pattern | `a4b3c3` ➔ `aaaabbbccc` |
+| **Q7** | String Expansion | Expand mixed encoded pattern and sort alphabetically | `b3c3a4` ➔ `aaaabbbccc` |
+| **Q8** | Frequency Map | Count character occurrences using a dictionary | `ababca` ➔ `{'a': 3, 'b': 2, 'c': 1}` |
+| **Q9** | Frequency Map | Display character frequencies in descriptive sentences | `ababca` ➔ `a occured 3 times...` |
+| **Q10** | Compression | Compress string by prefixing character counts | `aaaabbbc` ➔ `4a3b1c` |
+| **Q11** | Sorting | Segregate and sort letters first, followed by digits | `D5A2B1` ➔ `ABD125` |
+| **Q12** | ASCII Mapping | Shift character forward by subsequent integer using `ord()` & `chr()` | `a4b6c4` ➔ `aebhcg` |
+| **Q13** | Slicing | Remove characters located at even index positions | `"Orange"` ➔ `"rne"` |
+| **Q14** | Slicing | Extract first 3 and last 3 characters (min length 6) | `"Students"` ➔ `"Stunts"` |
+| **Q15** | Slicing | Separate and display even and odd index characters | `"Holiday"` ➔ Even: `Hldy`, Odd: `oia` |
+| **Q16** | Strings | Count total vowel occurrences in a string | `"Python"` ➔ `1` |
+| **Q17** | Functions | Basic function to add two numbers with user input | `add()` |
+| **Q18** | Functions | Parameterized function to add two numbers | `add(5, 7)` ➔ `12` |
+| **Q19** | Functions | Calculate factorial of a number using a function | `fact(5)` ➔ `120` |
+| **Q20** | OOP | Class and object creation with constructor `__init__` and methods | `Student("Avnish", 101)` |
 
 ---
 
-## 🛠️ Key Concepts & Summary
+## 🛠️ Key Concepts Covered
 
 ```mermaid
 mindmap
-  root((Python Practice))
-    Basics
-      Input/Output
-      Type Casting
-      Arithmetic & Math
-      Number Systems
-    Conditionals
-      if-elif-else
-      Nested if
-      Logical Operators
-    Data Structures & Strings
-      String Slicing
-      ASCII ord/chr
-      Dictionaries & Counts
-      Sorting & Joining
-    Functions & Logic
-      Modular Functions
-      Factorials & GCD
-      OOP Foundations
+  root((60 Python Questions))
+    Basics & Math
+      I/O and Types
+      Arithmetic Formulas
+      Number Bases bin/oct/hex
+      GCD and Factorial
+    Control Flow
+      if / elif / else
+      Nested Conditions
+      Loops and range
+    Strings & Data Structures
+      Slicing Patterns
+      ASCII Shift ord/chr
+      Dictionary Frequency Maps
+      String Compression
+    Functions & OOP
+      Custom Functions
+      Parameterized Calls
+      Class and Object
 ```
 
 ---
@@ -167,71 +153,72 @@ mindmap
 ## 🚀 Getting Started & Usage
 
 ### Prerequisites
-Make sure you have **Python 3.8+** and **Jupyter Notebook / JupyterLab** installed on your system.
+Make sure you have **Python 3.8+** installed.
 
 ```bash
-# Verify Python installation
+# Verify Python version
 python --version
-
-# Install Jupyter Notebook / JupyterLab (if not installed)
-pip install notebook jupyterlab
 ```
 
-### Running the Notebooks
+### Installation
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/avnish-007/Python_Basic_Pactice_Questions.git
+   cd Python_Basic_Pactice_Questions
    ```
 
-2. **Launch Jupyter Notebook:**
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Launch Jupyter Notebook or JupyterLab:**
    ```bash
    jupyter notebook
    ```
-   *or using JupyterLab:*
+   *or*
    ```bash
    jupyter lab
    ```
 
-3. **Open and Run:**
-   - Open [`questions.ipynb`](file:///questions.ipynb) to practice beginner questions.
-   - Open [`python.ipynb`](file:///python.ipynb) to explore interview questions and string algorithms.
-   - Run cells individually with `Shift + Enter`.
+4. Open either [`questions.ipynb`](file:///questions.ipynb) or [`python.ipynb`](file:///python.ipynb) and run cells with `Shift + Enter`.
 
 ---
 
-## 💡 Recommended Learning Path
+## 💡 Recommended Learning Roadmap
 
 ```text
-[Step 1: questions.ipynb (Q1 - Q13)]  --> Basics, I/O, Arithmetic & Base Conversions
-             ↓
-[Step 2: questions.ipynb (Q14 - Q38)] --> Decision Making, Conditionals, Nested Logic
-             ↓
-[Step 3: questions.ipynb (Q39 - Q40)] --> Iterations & Loops
-             ↓
-[Step 4: python.ipynb]                --> Complex Strings, Dictionaries, Algorithms & Functions
+[Phase 1] questions.ipynb (Q1 - Q13)  --> I/O, Arithmetic & Number Systems (bin/oct/hex)
+               ↓
+[Phase 2] questions.ipynb (Q14 - Q38) --> Decision Logic, Multi-way Conditionals & Nested if
+               ↓
+[Phase 3] questions.ipynb (Q39 - Q40) --> Iterations & Loops
+               ↓
+[Phase 4] python.ipynb (Q1 - Q16)     --> String Manipulation, Dictionaries & Frequency Mapping
+               ↓
+[Phase 5] python.ipynb (Q17 - Q20)    --> Modular Functions & OOP Foundations
 ```
 
 ---
 
 ## 🤝 Contributing
 
-Contributions, enhancements, and additional practice questions are welcome!
-1. Fork the Project.
-2. Create your Feature Branch (`git checkout -b feature/NewPracticeQuestions`).
-3. Commit your Changes (`git commit -m 'Add new practice questions'`).
-4. Push to the Branch (`git push origin feature/NewPracticeQuestions`).
-5. Open a Pull Request.
+Contributions, improvements, and new problem solutions are welcome!
+1. **Fork** the repository.
+2. Create your feature branch (`git checkout -b feature/NewProblems`).
+3. Commit your changes (`git commit -m 'Add new practice questions'`).
+4. Push to the branch (`git push origin feature/NewProblems`).
+5. Open a **Pull Request**.
 
 ---
 
 ## 📄 License
 
-Distributed under the [MIT License](LICENSE). Feel free to use these exercises for study and practice!
+Distributed under the [MIT License](LICENSE). You are free to use, modify, and share these practice exercises for learning and study.
 
 ---
 
 <div align="center">
-  <sub>Happy Coding! ⭐ Star this repository if you find it helpful!</sub>
+  <sub>⭐ If you find these practice questions helpful, consider giving this repository a star!</sub>
 </div>
